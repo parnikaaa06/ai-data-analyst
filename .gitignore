@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Node
+node_modules/
+.next/
+out/
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+backend/data/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env

@@ -1,0 +1,30 @@
+<svg width="800" height="400" xmlns="http://www.w3.org/2000/svg">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="60" y1="60" x2="60" y2="340" stroke="#000"/>
+<line x1="60" y1="340" x2="740" y2="340" stroke="#000"/>
+<line x1="55" y1="340.0" x2="60" y2="340.0" stroke="#000"/>
+<text x="50" y="344.0" font-size="12" text-anchor="end">$2,125</text>
+<line x1="55" y1="284.0" x2="60" y2="284.0" stroke="#000"/>
+<text x="50" y="288.0" font-size="12" text-anchor="end">$2,789</text>
+<line x1="55" y1="228.00000000000003" x2="60" y2="228.00000000000003" stroke="#000"/>
+<text x="50" y="232.00000000000003" font-size="12" text-anchor="end">$3,453</text>
+<line x1="55" y1="171.99999999999997" x2="60" y2="171.99999999999997" stroke="#000"/>
+<text x="50" y="175.99999999999997" font-size="12" text-anchor="end">$4,117</text>
+<line x1="55" y1="116.00000000000003" x2="60" y2="116.00000000000003" stroke="#000"/>
+<text x="50" y="120.00000000000003" font-size="12" text-anchor="end">$4,781</text>
+<line x1="55" y1="60.0" x2="60" y2="60.0" stroke="#000"/>
+<text x="50" y="64.0" font-size="12" text-anchor="end">$5,446</text>
+<text x="60.0" y="360" font-size="12" text-anchor="middle">2024-01</text>
+<text x="230.0" y="360" font-size="12" text-anchor="middle">2024-02</text>
+<text x="400.0" y="360" font-size="12" text-anchor="middle">2024-03</text>
+<text x="570.0" y="360" font-size="12" text-anchor="middle">2024-04</text>
+<path d="M 60.0 206.2 L 230.0 153.2 L 400.0 60.0 L 570.0 340.0" fill="none" stroke="#1f77b4" stroke-width="2"/>
+<circle cx="60.0" cy="206.2400240927571" r="4" fill="#1f77b4"/>
+<circle cx="230.0" cy="153.22090046679716" r="4" fill="#1f77b4"/>
+<circle cx="400.0" cy="60.0" r="4" fill="#1f77b4"/>
+<circle cx="570.0" cy="340.0" r="4" fill="#1f77b4"/>
+<path d="M 60.0 143.7 L 230.0 174.5 L 400.0 205.3 L 570.0 236.1 L 740.0 266.9" fill="none" stroke="#888" stroke-dasharray="6" stroke-width="1.5"/>
+<rect x="734.0" y="260.8799879536215" width="12" height="12" fill="#d62728"/>
+<text x="750.0" y="256.8799879536215" font-size="12" fill="#d62728">Forecast: $2,992.12</text>
+<text x="400.0" y="20" font-size="16" text-anchor="middle">Monthly Revenue Trend</text>
+</svg>

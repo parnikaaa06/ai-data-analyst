@@ -1,0 +1,14 @@
+Months analyzed: 4
+Monthly totals:
+ - 2024-01: $3,711.25
+ - 2024-02: $4,340.00
+ - 2024-03: $5,445.50
+ - 2024-04: $2,125.00
+
+Forecast for 2024-04 next month: $2,992.12
+
+No strong anomalies detected using simple IQR rule.
+Interpretation: Downward trend detected (negative linear slope).
+Recommendations:
+ - Monitor months with spikes/dips; correlate with promos or product launches.
+ - For longer-term forecasting use ARIMA/Prophet with more data.
